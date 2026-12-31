@@ -1,59 +1,172 @@
 <!doctype html>
-<html>
-<head>
-	<meta charset="utf-8">
-	<title>Victor Thorne</title>
-	<link href="css/stylesheet.css" rel="stylesheet" type="text/css">
-	<meta name="description" content="Victor Thorne - Man, Myth, Legend. Learn more about him within the webpage." />
-	<meta name="keywords" content="portfolio, blender, coding, unreal engine, photoshop, midi, modding" />
-	<meta http-equiv="author" content="Victor Thorne" />
-	<meta http-equiv="content-language" content="en-us" />
-</head>
-
-	
-<body>
-	<div id="navbar">
-		<a href="index.html"><img id="logo" src="images/Logo.jpg" width=5% height=5% alt="logo"/></a>
-		<a href=""><img id="options" src="images/Options.jpg" width= 4% height= 4% alt=""/></a>
-		<ul>
-			<li><a href="projects.html">Projects</a></li>
-<a href=""><li>Blog</li></a>
-			<a href="resume.html"><li>Resume</li>
-			</a>
-			<a href="concept.html"><li>Concept&nbsp;</li>
-			</a>
-			<a href="contact.html"><li>Contact</li></a>
-		</ul>
-	</div>
-	
-	<div id="introduction">
-		<img src="images/Victor Thorne11.png" width=30% alt=""/>
-		<h1>Victor Thorne's Portfolio</h1>
-	</div>
-	
-	<div id="greystripe">
-		<hr/>
-	</div>
-<div id="whitestripe">
-		<hr/>
-	</div>
-
-	<div id="summary">
-	  <h2>About Myself</h2>
-   	  	<a href="index.html"><img src="images/JPEG_20191020_154116.png" width="25%" alt=""></a>
-<div class="column">
-    <p>Hello! My name is Victor Thorne and this is my site! I am currently majoring in Computer Science and have a few different projects that I am currently working on. Some hobbies of mine include 3D modelling, piano, video games, animation, programming, and cybersecurity.&nbsp; &nbsp; &nbsp; &nbsp; </p>
-		  <p>The purpose of this site is to create a place for me to record my interest and for me to talk about new information I learn along the way. This might also be used as a future portfolio. Have fun viewing!!&nbsp; &nbsp; &nbsp;&nbsp;</p>
-    	</div>
-	</div>
-	
-	<div id="endnote">
-		<ul align="center">
-			<a href=""><li>Support</li></a>
-			<a href=""><li>Email Signup</li></a>
-			<a href="mailto:vgtman64@gmail.com"><li>Contact</li></a>
-			<a href=""><li>Careers</li></a>
-		</ul>
-	</div>
-</body>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Victor Thorne | Accounting and IT | 2027</title>
+    <meta name="description" content="Victor Thorne’s work in accounting, data analysis and IT support, with a few music and animation projects along the way.">
+    <link rel="icon" href="archive/avatar.png">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="portfolio.js"></script>
+    <script defer src="portrait.js"></script>
+  </head>
+  <body id="top">
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a href="#top" class="brand">
+        <img src="archive/avatar.png" width="44" height="44" alt="">Victor Thorne</a>
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#experience">Résumé</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div>
+          <h1>
+            <span>Hi, I’m </span>Victor Thorne</h1>
+          <p>I study accounting at the University of Mississippi. I spent four years in IT support, helping people get their computers, networks and office phones working again.</p>
+          <p>These days I’m interested in IT audit, especially how data gets from a transaction to a financial report.</p>
+          <a href="#projects">See my projects</a>
+          <a href="#experience">View résumé</a>
+          <p class="print">Victor@VictorThorne.com · victorthorne.com</p>
+        </div>
+        <div class="sky">
+          <div id="transitBgLayer" aria-hidden="true"></div>
+          <div id="portraitStage" role="img" aria-label="Portrait of Victor Thorne">
+            <div id="portraitLayerBackground"></div>
+            <canvas id="characterCanvas" width="640" height="640"></canvas>
+            <canvas id="foregroundCanvas" width="640" height="640"></canvas>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="line">
+          <h2>Projects</h2>
+          <div role="group" aria-label="Filter projects" class="filters">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="data" aria-pressed="false">Accounting</button>
+            <button type="button" data-filter="tech" aria-pressed="false">Systems</button>
+            <button type="button" data-filter="art" aria-pressed="false">Creative</button>
+          </div>
+        </div>
+        <article data-topic="data" class="feature">
+          <h3>Whose sale was it?</h3>
+          <div>
+            <p>For a class project, I ranked employees by sales. When I checked the totals, I found that <strong>44.5% of item revenue</strong> came from transactions with no employee listed.</p>
+            <p>An online order might go through automatically. A sale at the register might have a missing employee ID. Both would look the same in my report, so I recommended separating automated orders from missing records before using the rankings to evaluate staff.</p>
+            <details>
+              <summary>How I checked the data</summary>
+              <p>I used SQL, Excel and Tableau to compare revenue by customer and employee. Grouping the rows with blank employee IDs let me measure how much revenue the rankings left out.</p>
+              <p>I also reviewed spending and unpaid invoices. In the class dataset, monthly spending peaked at $4.12 million, and four vendors each had more than $300,000 outstanding.</p>
+            </details>
+          </div>
+        </article>
+        <article data-topic="tech" class="feature">
+          <h3>Study workflow</h3>
+          <div>
+            <p>I wanted to make practice exams from my lecture recordings and PDFs. I also wanted a way to check each answer against the page it came from.</p>
+            <p>I built a workstation that transcribes recordings, searches documents and drafts questions locally.</p>
+            <details>
+              <summary>From a recording to a practice exam</summary>
+              <p>My workstation watches selected Google Drive folders for new files. Whisper transcribes recordings, PyMuPDF extracts text from PDFs, and Tesseract reads scanned pages. I save the text in Obsidian and use a local model through Ollama to draft questions. I check the answers against the source material.</p>
+            </details>
+          </div>
+        </article>
+        <article data-topic="art" id="floor-plans" class="feature">
+          <h3>Apartment floor plans</h3>
+          <div>
+            <p>I used photogrammetry to build 3D models of apartments, then cleaned up the models in Blender. I paired them with 360° photos and 2D vector floor plans.</p>
+            <p>I also experimented with Three.js so people could explore the layouts in a browser.</p>
+            <a href="#floor-plan">See the Blender render</a>
+          </div>
+        </article>
+        <details data-topic="tech">
+          <summary>Home lab</summary>
+          <p>I set up a file server with SMB shares, folder permissions and automated transfers. I use VLANs to separate smart devices, Pi-hole to filter DNS requests and a mobile hotspot as a backup internet connection.</p>
+          <p>I also set up a site-to-site VPN so I could access my home media library remotely from a PlayStation 2.</p>
+        </details>
+        <details data-topic="art">
+          <summary>Blender and the moving portrait</summary>
+          <p>In Blender, I use keyframes to experiment with how a character shifts their weight. The portrait on this page uses a simpler trick. I split the photo into three layers and used JavaScript to move the middle one a few pixels at a time.</p>
+        </details>
+      </section>
+      <section id="about">
+        <h2>About me</h2>
+        <div class="bio">
+          <p>I started this site when I was studying computer science. I wanted a place to keep track of whatever I was learning, including the music I was working out on the piano.</p>
+          <p>I worked full time while earning my associate degree. Before transferring to Ole Miss, I spent a year reviewing math and accounting. That’s when I started building my own study tools.</p>
+        </div>
+        <div id="concept" class="gallery">
+          <figure>
+            <img src="archive/piano.jpg" width="1365" height="768" alt="Green MIDI notes arranged in a piano roll editor">
+            <figcaption>MIDI piano roll from my original music page</figcaption>
+          </figure>
+          <figure id="floor-plan">
+            <img src="archive/floor-plan.jpg" width="1365" height="768" alt="Overhead 3D rendering of an apartment showing the rooms, kitchen and connecting hallway">
+            <figcaption>Rendered floor plan built in Blender</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="experience">
+        <div class="line">
+          <h2>Education &amp; experience</h2>
+          <button type="button" id="printResumeBtn">Print résumé</button>
+        </div>
+        <div class="resume">
+          <div>
+            <h3>University of Mississippi</h3>
+            <p class="role">Bachelor of Accountancy, expected May 2028</p>
+            <p>I’m studying at the Patterson School of Accountancy. My coursework includes accounting systems, intermediate accounting and corporate finance. I’m maintaining a 3.76 GPA.</p>
+            <h3>Mississippi Gulf Coast Community College</h3>
+            <p class="role">Associate of Science with Special Honors</p>
+            <p>I studied calculus, linear algebra, honors physics, C++, Visual Basic, business law and statistics. I was a member of Phi Theta Kappa and the MGCCC Honors Society and made the President’s and Vice President’s Lists.</p>
+            <h3>Digital Network Solutions</h3>
+            <p class="role">IT support technician, 2022 to 2026</p>
+            <p>I diagnosed workstation problems, administered client networks and installed hardware and Zultys phone systems. I walked clients through fixes and completed HIPAA training.</p>
+            <h3>Earlier work</h3>
+            <p>I prepared guest facilities at Margaritaville and trained new stockers, organized freight and helped customers at Walmart.</p>
+          </div>
+          <aside>
+            <h3>Accounting systems</h3>
+            <p>Internal controls, COSO, business process mapping with BPMN and relational database design.</p>
+            <h3>Financial modeling</h3>
+            <p>Excel PivotTables, VLOOKUP, Scenario Manager, Goal Seek, sensitivity tables and Simplex LP Solver.</p>
+            <h3>Data and software</h3>
+            <p>SQL, Tableau, Power BI, Python, C++, Visual Basic, JavaScript, HTML and CSS.</p>
+            <h3>Infrastructure</h3>
+            <p>Windows, Linux, network administration, VoIP and shared storage.</p>
+            <h3>Credentials earned and training</h3>
+            <p>CompTIA A+, Network+ and Security+. OSHA General Industry training. ACT National Career Readiness Certificate (Platinum).</p>
+          </aside>
+        </div>
+      </section>
+      <section id="contact">
+        <img src="archive/hello.png" width="360" height="618" alt="">
+        <div>
+          <h2>Contact</h2>
+          <p>I’m interested in IT audit, risk advisory, public accounting and business analytics. If you’re hiring or have a question about a project, you can reach me here.</p>
+          <a id="emailText" href="mailto:Victor@VictorThorne.com">Victor@VictorThorne.com</a>
+          <button type="button" id="copyEmailBtn" aria-live="polite">Copy address</button>
+          <details>
+            <summary>Draft an email</summary>
+            <form id="contactForm">
+              <label>Name<input type="text" id="senderName" autocomplete="name" required>
+              </label>
+              <label>Email<input type="email" id="senderEmail" autocomplete="email" required>
+              </label>
+              <label>Message<textarea id="senderMessage" rows="5" required></textarea>
+              </label>
+              <button type="submit">Open in my email app</button>
+              <span id="formStatus" role="status"></span>
+            </form>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>© 2027 Victor Thorne <a href="#top">Back to top</a>
+    </footer>
+  </body>
 </html>
